@@ -1,0 +1,6 @@
+langchain
+langchain_community
+langchain_tavily
+langchain_groq
+python-dotenv
+beautifulsoup4
